@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <title>Sistem Absensi Online</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h2>Sistem Absensi Online</h2>
+
+<form id="absenForm">
+  <input type="text" id="nama" placeholder="Nama" required>
+  <input type="text" id="nim" placeholder="NIM" required>
+  <input type="date" id="pickdate" name="date" required>
+
+  <select id="status">
+    <option value="Hadir">Hadir</option>
+    <option value="Izin">Izin</option>
+    <option value="Alpha">Alpha</option>
+  </select>
+
+  <button type="submit">Simpan</button>
+</form>
+
+<table>
+  <thead>
+    <tr>
+      <th>Nama</th>
+      <th>NIM</th>
+      <th>Tanggal</th>
+      <th>Status</th>
+      <th>Aksi</th>
+    </tr>
+  </thead>
+  <tbody id="dataAbsensi"></tbody>
+</table>
+
+<script src="script.js"></script>
+</body>
+</html>
